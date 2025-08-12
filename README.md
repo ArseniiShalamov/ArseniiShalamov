@@ -7,10 +7,11 @@ Actively looking for a **student / intern** role to gain real-world experience.
 **Interests:** Systems programming, operating systems, networks, algorithms, ML.
 
 #### Highlights
-- 🧰 **C Projects** – OS/systems exercises (shell, paging, data structures).
+- 🧰 **C Projects**
 - 🧮 **Algorithms & Data Structures** – clean, tested solutions.
 - 🌐 **Networks** – TCP/UDP socket tools and labs.
-- 🧪 **ML (Microbiome)** – preprocessing, cross-validation, ROC/PR, calibration.
+
+
 
 **Contact**
 - Email: arsenshalamov16@gmail.com
